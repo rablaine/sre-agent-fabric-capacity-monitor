@@ -2,6 +2,8 @@
 
 This walkthrough shows how to build a read-only monitor for Microsoft Fabric capacity throttling. It reports when throttling occurs, which operations show delays, what may have contributed, and what to investigate or change.
 
+See [Pricing](./Pricing.md) for the SRE Agent base charge and measured Fabric telemetry costs.
+
 ## Prerequisites
 
 - **Fabric capacity:** Start with at least one active [Fabric capacity](https://learn.microsoft.com/en-us/fabric/enterprise/licenses).
